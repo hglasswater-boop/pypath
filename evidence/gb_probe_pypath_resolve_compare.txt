@@ -1,0 +1,18 @@
+== versions ==
+3.11.9 nt win32
+3.12.3 posix linux
+== application interpreter (nt) ==
+23
+{"entries": 15, "kind": "built", "links_made": 9, "links_refused": []}
+== system interpreter (posix) ==
+23
+{"entries": 15, "kind": "built", "links_made": 9, "links_refused": []}
+== rows where the two questions disagree (per interpreter) ==
+app hop1                               resolve=error:RuntimeError:Symlink loop from 'C:\\Users\\hglas\\AppData\\Local\\Temp\\gb-pypath-resolve-v710yu_d\\hop1' realpath=<ROOT>\hop1
+app selfloop                           resolve=error:RuntimeError:Symlink loop from 'C:\\Users\\hglas\\AppData\\Local\\Temp\\gb-pypath-resolve-v710yu_d\\selfloop' realpath=<ROOT>\selfloop
+app selfloop/anything.txt              resolve=error:RuntimeError:Symlink loop from 'C:\\Users\\hglas\\AppData\\Local\\Temp\\gb-pypath-resolve-v710yu_d\\selfloop\\anything.txt' realpath=<ROOT>\selfloop\anything.txt
+app_disagreeing_rows=3
+sys hop1                               resolve=error:RuntimeError:Symlink loop from '/tmp/gb-pypath-resolve-v0tgb8wn/hop1' realpath=<ROOT>/hop1
+sys selfloop                           resolve=error:RuntimeError:Symlink loop from '/tmp/gb-pypath-resolve-v0tgb8wn/selfloop' realpath=<ROOT>/selfloop
+sys selfloop/anything.txt              resolve=error:RuntimeError:Symlink loop from '/tmp/gb-pypath-resolve-v0tgb8wn/selfloop/anything.txt' realpath=<ROOT>/selfloop/anything.txt
+sys_disagreeing_rows=3

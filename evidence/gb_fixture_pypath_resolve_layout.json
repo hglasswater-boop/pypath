@@ -1,0 +1,40 @@
+{
+  "kind": "layout",
+  "purpose": "One tree that both the reference probe and the Go test build, so the recorded answers are replayable and not just descriptions. Paths are relative to a root the runner creates; entries are built in the order listed.",
+  "entries": [
+    { "mkdir": "real" },
+    { "mkdir": "real/deeper" },
+    { "file": "real/target.txt", "text": "target" },
+    { "file": "real/deeper/nested.txt", "text": "nested" },
+    { "symlink": "dirlink", "to": "real" },
+    { "symlink": "nestlink", "to": "real/deeper" },
+    { "symlink": "filelink", "to": "real/target.txt" },
+    { "symlink": "chainlink", "to": "dirlink" },
+    { "symlink": "hop1", "to": "hop2" },
+    { "symlink": "hop2", "to": "hop1" },
+    { "symlink": "selfloop", "to": "selfloop" },
+    { "symlink": "updir", "to": ".." },
+    { "mkdir": "dangling_parent" },
+    { "symlink": "dangling_parent/gone", "to": "nowhere" },
+    { "file": "plain.txt", "text": "plain" }
+  ],
+  "queries": [
+    { "path": "plain.txt", "note": "a real file with nothing to resolve" },
+    { "path": "real/target.txt", "note": "already absolute-looking content, still relative here" },
+    { "path": "filelink", "note": "a link that names a file" },
+    { "path": "filelink/../deeper/nested.txt", "note": "the two hosts split here: posixpath follows the link first and answers under real/, while ntpath folds 'filelink\\..' before reading any link" },
+    { "path": "dirlink/target.txt", "note": "through a directory link" },
+    { "path": "dirlink/./target.txt", "note": "a dot component inside a followed directory" },
+    { "path": "dirlink/../plain.txt", "note": "dot-dot after a directory link returns to the root" },
+    { "path": "chainlink/deeper/nested.txt", "note": "two directory links in a row" },
+    { "path": "nestlink/nested.txt", "note": "a link to a nested directory" },
+    { "path": "hop1", "note": "two links pointing at each other" },
+    { "path": "selfloop", "note": "a link pointing at itself" },
+    { "path": "selfloop/anything.txt", "note": "the loop is only reached by walking into it" },
+    { "path": "updir/plain.txt", "note": "a link whose target is the parent of its own directory" },
+    { "path": "dangling_parent/gone/inside.txt", "note": "a link into nothing, then components past it" },
+    { "path": "missing/deep/file.txt", "note": "nothing of this exists" },
+    { "path": "./real/../real/target.txt", "note": "dots and dot-dots that cancel before any link" },
+    { "path": "real/nonexistent.bin", "note": "an existing directory with a missing leaf" }
+  ]
+}

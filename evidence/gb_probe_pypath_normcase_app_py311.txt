@@ -1,0 +1,302 @@
+{"implementation": "cpython", "kind": "identity", "os_name": "nt", "sys_platform": "win32", "ucd_version": "14.0.0", "version": "3.11.9"}
+{"api_of_ABC": "616263", "kind": "sanity", "lower_of_ABC": "616263", "nt_normcase_of_ABC": "616263"}
+{"kind": "section", "name": "hand"}
+{"api_same_input": "633a5cc4b0", "in": "433a5cc4b0", "kind": "hand", "lower": "633a5c69cc87", "nt_normcase": "633a5cc4b0"}
+{"api_same_input": "633a5cc4b0697374616e62756c", "in": "433a5cc4b0697374616e62756c", "kind": "hand", "lower": "633a5c69cc87697374616e62756c", "nt_normcase": "633a5cc4b0697374616e62756c"}
+{"api_same_input": "633a5c69cc87", "in": "433a5c69cc87", "kind": "hand", "lower": "633a5c69cc87", "nt_normcase": "633a5c69cc87"}
+{"api_same_input": "633a5cc4b1", "in": "433a5cc4b1", "kind": "hand", "lower": "633a5cc4b1", "nt_normcase": "633a5cc4b1"}
+{"api_same_input": "633a5c69", "in": "433a5c49", "kind": "hand", "lower": "633a5c69", "nt_normcase": "633a5c69"}
+{"api_same_input": "633a5c69", "in": "433a5c69", "kind": "hand", "lower": "633a5c69", "nt_normcase": "633a5c69"}
+{"api_same_input": "cf83", "in": "cea3", "kind": "hand", "lower": "cf83", "nt_normcase": "cf83"}
+{"api_same_input": "cf82", "in": "cf82", "kind": "hand", "lower": "cf82", "nt_normcase": "cf82"}
+{"api_same_input": "cf83", "in": "cf83", "kind": "hand", "lower": "cf83", "nt_normcase": "cf83"}
+{"api_same_input": "633a5cceb1cf83", "in": "433a5cce91cea3", "kind": "hand", "lower": "633a5cceb1cf82", "nt_normcase": "633a5cceb1cf83"}
+{"api_same_input": "633a5ccf83cebfcf83", "in": "433a5ccea3ce9fcea3", "kind": "hand", "lower": "633a5ccf83cebfcf82", "nt_normcase": "633a5ccf83cebfcf83"}
+{"api_same_input": "633a5ccf8331", "in": "433a5ccea331", "kind": "hand", "lower": "633a5ccf8331", "nt_normcase": "633a5ccf8331"}
+{"api_same_input": "633a5cceb9", "in": "433a5cce99", "kind": "hand", "lower": "633a5cceb9", "nt_normcase": "633a5cceb9"}
+{"api_same_input": "633a5cceaf", "in": "433a5cce8a", "kind": "hand", "lower": "633a5cceaf", "nt_normcase": "633a5cceaf"}
+{"api_same_input": "633a5cefbd81efbd82", "in": "433a5cefbca1efbca2", "kind": "hand", "lower": "633a5cefbd81efbd82", "nt_normcase": "633a5cefbd81efbd82"}
+{"api_same_input": "633a5cf09090a8", "in": "433a5cf0909080", "kind": "hand", "lower": "633a5cf09090a8", "nt_normcase": "633a5cf09090a8"}
+{"api_same_input": "633a5cf09092b0", "in": "433a5cf09092b0", "kind": "hand", "lower": "633a5cf0909398", "nt_normcase": "633a5cf09092b0"}
+{"api_same_input": "633a5cf09ea480", "in": "433a5cf09ea480", "kind": "hand", "lower": "633a5cf09ea4a2", "nt_normcase": "633a5cf09ea480"}
+{"api_same_input": "633a5cf09f86a0", "in": "433a5cf09f86a0", "kind": "hand", "lower": "633a5cf09f86a0", "nt_normcase": "633a5cf09f86a0"}
+{"api_same_input": "633a5cc3a9", "in": "433a5cc389", "kind": "hand", "lower": "633a5cc3a9", "nt_normcase": "633a5cc3a9"}
+{"api_same_input": "635cc3a95c78", "in": "435cc3895c78", "kind": "hand", "lower": "635cc3a95c78", "nt_normcase": "635cc3a95c78"}
+{"api_same_input": "633a5c6173", "in": "433a5c4153", "kind": "hand", "lower": "633a5c6173", "nt_normcase": "633a5c6173"}
+{"api_same_input": "633a5c6173", "in": "433a5c6173", "kind": "hand", "lower": "633a5c6173", "nt_normcase": "633a5c6173"}
+{"api_same_input": "633a5c6d6978", "in": "433a5c4d6958", "kind": "hand", "lower": "633a5c6d6978", "nt_normcase": "633a5c6d6978"}
+{"kind": "section", "name": "bmp", "range": "U+0080..U+FFFF, one code point at a time under a separator", "separator": "5c"}
+{"api": "\\\u0130", "category": "Lu", "cp": "U+0130", "kind": "bmp_diff", "lower": "5c69cc87", "nt_normcase": "5cc4b0"}
+{"api": "\\\u01c5", "category": "Lt", "cp": "U+01C5", "kind": "bmp_diff", "lower": "5cc786", "nt_normcase": "5cc785"}
+{"api": "\\\u01c8", "category": "Lt", "cp": "U+01C8", "kind": "bmp_diff", "lower": "5cc789", "nt_normcase": "5cc788"}
+{"api": "\\\u01cb", "category": "Lt", "cp": "U+01CB", "kind": "bmp_diff", "lower": "5cc78c", "nt_normcase": "5cc78b"}
+{"api": "\\\u01f2", "category": "Lt", "cp": "U+01F2", "kind": "bmp_diff", "lower": "5cc7b3", "nt_normcase": "5cc7b2"}
+{"api": "\\\u037f", "category": "Lu", "cp": "U+037F", "kind": "bmp_diff", "lower": "5ccfb3", "nt_normcase": "5ccdbf"}
+{"api": "\\\u03f4", "category": "Lu", "cp": "U+03F4", "kind": "bmp_diff", "lower": "5cceb8", "nt_normcase": "5ccfb4"}
+{"api": "\\\u0524", "category": "Lu", "cp": "U+0524", "kind": "bmp_diff", "lower": "5cd4a5", "nt_normcase": "5cd4a4"}
+{"api": "\\\u0526", "category": "Lu", "cp": "U+0526", "kind": "bmp_diff", "lower": "5cd4a7", "nt_normcase": "5cd4a6"}
+{"api": "\\\u0528", "category": "Lu", "cp": "U+0528", "kind": "bmp_diff", "lower": "5cd4a9", "nt_normcase": "5cd4a8"}
+{"api": "\\\u052a", "category": "Lu", "cp": "U+052A", "kind": "bmp_diff", "lower": "5cd4ab", "nt_normcase": "5cd4aa"}
+{"api": "\\\u052c", "category": "Lu", "cp": "U+052C", "kind": "bmp_diff", "lower": "5cd4ad", "nt_normcase": "5cd4ac"}
+{"api": "\\\u052e", "category": "Lu", "cp": "U+052E", "kind": "bmp_diff", "lower": "5cd4af", "nt_normcase": "5cd4ae"}
+{"api": "\\\u10c7", "category": "Lu", "cp": "U+10C7", "kind": "bmp_diff", "lower": "5ce2b4a7", "nt_normcase": "5ce18387"}
+{"api": "\\\u10cd", "category": "Lu", "cp": "U+10CD", "kind": "bmp_diff", "lower": "5ce2b4ad", "nt_normcase": "5ce1838d"}
+{"api": "\\\u13a0", "category": "Lu", "cp": "U+13A0", "kind": "bmp_diff", "lower": "5ceaadb0", "nt_normcase": "5ce18ea0"}
+{"api": "\\\u13a1", "category": "Lu", "cp": "U+13A1", "kind": "bmp_diff", "lower": "5ceaadb1", "nt_normcase": "5ce18ea1"}
+{"api": "\\\u13a2", "category": "Lu", "cp": "U+13A2", "kind": "bmp_diff", "lower": "5ceaadb2", "nt_normcase": "5ce18ea2"}
+{"api": "\\\u13a3", "category": "Lu", "cp": "U+13A3", "kind": "bmp_diff", "lower": "5ceaadb3", "nt_normcase": "5ce18ea3"}
+{"api": "\\\u13a4", "category": "Lu", "cp": "U+13A4", "kind": "bmp_diff", "lower": "5ceaadb4", "nt_normcase": "5ce18ea4"}
+{"api": "\\\u13a5", "category": "Lu", "cp": "U+13A5", "kind": "bmp_diff", "lower": "5ceaadb5", "nt_normcase": "5ce18ea5"}
+{"api": "\\\u13a6", "category": "Lu", "cp": "U+13A6", "kind": "bmp_diff", "lower": "5ceaadb6", "nt_normcase": "5ce18ea6"}
+{"api": "\\\u13a7", "category": "Lu", "cp": "U+13A7", "kind": "bmp_diff", "lower": "5ceaadb7", "nt_normcase": "5ce18ea7"}
+{"api": "\\\u13a8", "category": "Lu", "cp": "U+13A8", "kind": "bmp_diff", "lower": "5ceaadb8", "nt_normcase": "5ce18ea8"}
+{"api": "\\\u13a9", "category": "Lu", "cp": "U+13A9", "kind": "bmp_diff", "lower": "5ceaadb9", "nt_normcase": "5ce18ea9"}
+{"api": "\\\u13aa", "category": "Lu", "cp": "U+13AA", "kind": "bmp_diff", "lower": "5ceaadba", "nt_normcase": "5ce18eaa"}
+{"api": "\\\u13ab", "category": "Lu", "cp": "U+13AB", "kind": "bmp_diff", "lower": "5ceaadbb", "nt_normcase": "5ce18eab"}
+{"api": "\\\u13ac", "category": "Lu", "cp": "U+13AC", "kind": "bmp_diff", "lower": "5ceaadbc", "nt_normcase": "5ce18eac"}
+{"api": "\\\u13ad", "category": "Lu", "cp": "U+13AD", "kind": "bmp_diff", "lower": "5ceaadbd", "nt_normcase": "5ce18ead"}
+{"api": "\\\u13ae", "category": "Lu", "cp": "U+13AE", "kind": "bmp_diff", "lower": "5ceaadbe", "nt_normcase": "5ce18eae"}
+{"api": "\\\u13af", "category": "Lu", "cp": "U+13AF", "kind": "bmp_diff", "lower": "5ceaadbf", "nt_normcase": "5ce18eaf"}
+{"api": "\\\u13b0", "category": "Lu", "cp": "U+13B0", "kind": "bmp_diff", "lower": "5ceaae80", "nt_normcase": "5ce18eb0"}
+{"api": "\\\u13b1", "category": "Lu", "cp": "U+13B1", "kind": "bmp_diff", "lower": "5ceaae81", "nt_normcase": "5ce18eb1"}
+{"api": "\\\u13b2", "category": "Lu", "cp": "U+13B2", "kind": "bmp_diff", "lower": "5ceaae82", "nt_normcase": "5ce18eb2"}
+{"api": "\\\u13b3", "category": "Lu", "cp": "U+13B3", "kind": "bmp_diff", "lower": "5ceaae83", "nt_normcase": "5ce18eb3"}
+{"api": "\\\u13b4", "category": "Lu", "cp": "U+13B4", "kind": "bmp_diff", "lower": "5ceaae84", "nt_normcase": "5ce18eb4"}
+{"api": "\\\u13b5", "category": "Lu", "cp": "U+13B5", "kind": "bmp_diff", "lower": "5ceaae85", "nt_normcase": "5ce18eb5"}
+{"api": "\\\u13b6", "category": "Lu", "cp": "U+13B6", "kind": "bmp_diff", "lower": "5ceaae86", "nt_normcase": "5ce18eb6"}
+{"api": "\\\u13b7", "category": "Lu", "cp": "U+13B7", "kind": "bmp_diff", "lower": "5ceaae87", "nt_normcase": "5ce18eb7"}
+{"api": "\\\u13b8", "category": "Lu", "cp": "U+13B8", "kind": "bmp_diff", "lower": "5ceaae88", "nt_normcase": "5ce18eb8"}
+{"api": "\\\u13b9", "category": "Lu", "cp": "U+13B9", "kind": "bmp_diff", "lower": "5ceaae89", "nt_normcase": "5ce18eb9"}
+{"api": "\\\u13ba", "category": "Lu", "cp": "U+13BA", "kind": "bmp_diff", "lower": "5ceaae8a", "nt_normcase": "5ce18eba"}
+{"api": "\\\u13bb", "category": "Lu", "cp": "U+13BB", "kind": "bmp_diff", "lower": "5ceaae8b", "nt_normcase": "5ce18ebb"}
+{"api": "\\\u13bc", "category": "Lu", "cp": "U+13BC", "kind": "bmp_diff", "lower": "5ceaae8c", "nt_normcase": "5ce18ebc"}
+{"api": "\\\u13bd", "category": "Lu", "cp": "U+13BD", "kind": "bmp_diff", "lower": "5ceaae8d", "nt_normcase": "5ce18ebd"}
+{"api": "\\\u13be", "category": "Lu", "cp": "U+13BE", "kind": "bmp_diff", "lower": "5ceaae8e", "nt_normcase": "5ce18ebe"}
+{"api": "\\\u13bf", "category": "Lu", "cp": "U+13BF", "kind": "bmp_diff", "lower": "5ceaae8f", "nt_normcase": "5ce18ebf"}
+{"api": "\\\u13c0", "category": "Lu", "cp": "U+13C0", "kind": "bmp_diff", "lower": "5ceaae90", "nt_normcase": "5ce18f80"}
+{"api": "\\\u13c1", "category": "Lu", "cp": "U+13C1", "kind": "bmp_diff", "lower": "5ceaae91", "nt_normcase": "5ce18f81"}
+{"api": "\\\u13c2", "category": "Lu", "cp": "U+13C2", "kind": "bmp_diff", "lower": "5ceaae92", "nt_normcase": "5ce18f82"}
+{"api": "\\\u13c3", "category": "Lu", "cp": "U+13C3", "kind": "bmp_diff", "lower": "5ceaae93", "nt_normcase": "5ce18f83"}
+{"api": "\\\u13c4", "category": "Lu", "cp": "U+13C4", "kind": "bmp_diff", "lower": "5ceaae94", "nt_normcase": "5ce18f84"}
+{"api": "\\\u13c5", "category": "Lu", "cp": "U+13C5", "kind": "bmp_diff", "lower": "5ceaae95", "nt_normcase": "5ce18f85"}
+{"api": "\\\u13c6", "category": "Lu", "cp": "U+13C6", "kind": "bmp_diff", "lower": "5ceaae96", "nt_normcase": "5ce18f86"}
+{"api": "\\\u13c7", "category": "Lu", "cp": "U+13C7", "kind": "bmp_diff", "lower": "5ceaae97", "nt_normcase": "5ce18f87"}
+{"api": "\\\u13c8", "category": "Lu", "cp": "U+13C8", "kind": "bmp_diff", "lower": "5ceaae98", "nt_normcase": "5ce18f88"}
+{"api": "\\\u13c9", "category": "Lu", "cp": "U+13C9", "kind": "bmp_diff", "lower": "5ceaae99", "nt_normcase": "5ce18f89"}
+{"api": "\\\u13ca", "category": "Lu", "cp": "U+13CA", "kind": "bmp_diff", "lower": "5ceaae9a", "nt_normcase": "5ce18f8a"}
+{"api": "\\\u13cb", "category": "Lu", "cp": "U+13CB", "kind": "bmp_diff", "lower": "5ceaae9b", "nt_normcase": "5ce18f8b"}
+{"api": "\\\u13cc", "category": "Lu", "cp": "U+13CC", "kind": "bmp_diff", "lower": "5ceaae9c", "nt_normcase": "5ce18f8c"}
+{"api": "\\\u13cd", "category": "Lu", "cp": "U+13CD", "kind": "bmp_diff", "lower": "5ceaae9d", "nt_normcase": "5ce18f8d"}
+{"api": "\\\u13ce", "category": "Lu", "cp": "U+13CE", "kind": "bmp_diff", "lower": "5ceaae9e", "nt_normcase": "5ce18f8e"}
+{"api": "\\\u13cf", "category": "Lu", "cp": "U+13CF", "kind": "bmp_diff", "lower": "5ceaae9f", "nt_normcase": "5ce18f8f"}
+{"api": "\\\u13d0", "category": "Lu", "cp": "U+13D0", "kind": "bmp_diff", "lower": "5ceaaea0", "nt_normcase": "5ce18f90"}
+{"api": "\\\u13d1", "category": "Lu", "cp": "U+13D1", "kind": "bmp_diff", "lower": "5ceaaea1", "nt_normcase": "5ce18f91"}
+{"api": "\\\u13d2", "category": "Lu", "cp": "U+13D2", "kind": "bmp_diff", "lower": "5ceaaea2", "nt_normcase": "5ce18f92"}
+{"api": "\\\u13d3", "category": "Lu", "cp": "U+13D3", "kind": "bmp_diff", "lower": "5ceaaea3", "nt_normcase": "5ce18f93"}
+{"api": "\\\u13d4", "category": "Lu", "cp": "U+13D4", "kind": "bmp_diff", "lower": "5ceaaea4", "nt_normcase": "5ce18f94"}
+{"api": "\\\u13d5", "category": "Lu", "cp": "U+13D5", "kind": "bmp_diff", "lower": "5ceaaea5", "nt_normcase": "5ce18f95"}
+{"api": "\\\u13d6", "category": "Lu", "cp": "U+13D6", "kind": "bmp_diff", "lower": "5ceaaea6", "nt_normcase": "5ce18f96"}
+{"api": "\\\u13d7", "category": "Lu", "cp": "U+13D7", "kind": "bmp_diff", "lower": "5ceaaea7", "nt_normcase": "5ce18f97"}
+{"api": "\\\u13d8", "category": "Lu", "cp": "U+13D8", "kind": "bmp_diff", "lower": "5ceaaea8", "nt_normcase": "5ce18f98"}
+{"api": "\\\u13d9", "category": "Lu", "cp": "U+13D9", "kind": "bmp_diff", "lower": "5ceaaea9", "nt_normcase": "5ce18f99"}
+{"api": "\\\u13da", "category": "Lu", "cp": "U+13DA", "kind": "bmp_diff", "lower": "5ceaaeaa", "nt_normcase": "5ce18f9a"}
+{"api": "\\\u13db", "category": "Lu", "cp": "U+13DB", "kind": "bmp_diff", "lower": "5ceaaeab", "nt_normcase": "5ce18f9b"}
+{"api": "\\\u13dc", "category": "Lu", "cp": "U+13DC", "kind": "bmp_diff", "lower": "5ceaaeac", "nt_normcase": "5ce18f9c"}
+{"api": "\\\u13dd", "category": "Lu", "cp": "U+13DD", "kind": "bmp_diff", "lower": "5ceaaead", "nt_normcase": "5ce18f9d"}
+{"api": "\\\u13de", "category": "Lu", "cp": "U+13DE", "kind": "bmp_diff", "lower": "5ceaaeae", "nt_normcase": "5ce18f9e"}
+{"api": "\\\u13df", "category": "Lu", "cp": "U+13DF", "kind": "bmp_diff", "lower": "5ceaaeaf", "nt_normcase": "5ce18f9f"}
+{"api": "\\\u13e0", "category": "Lu", "cp": "U+13E0", "kind": "bmp_diff", "lower": "5ceaaeb0", "nt_normcase": "5ce18fa0"}
+{"api": "\\\u13e1", "category": "Lu", "cp": "U+13E1", "kind": "bmp_diff", "lower": "5ceaaeb1", "nt_normcase": "5ce18fa1"}
+{"api": "\\\u13e2", "category": "Lu", "cp": "U+13E2", "kind": "bmp_diff", "lower": "5ceaaeb2", "nt_normcase": "5ce18fa2"}
+{"api": "\\\u13e3", "category": "Lu", "cp": "U+13E3", "kind": "bmp_diff", "lower": "5ceaaeb3", "nt_normcase": "5ce18fa3"}
+{"api": "\\\u13e4", "category": "Lu", "cp": "U+13E4", "kind": "bmp_diff", "lower": "5ceaaeb4", "nt_normcase": "5ce18fa4"}
+{"api": "\\\u13e5", "category": "Lu", "cp": "U+13E5", "kind": "bmp_diff", "lower": "5ceaaeb5", "nt_normcase": "5ce18fa5"}
+{"api": "\\\u13e6", "category": "Lu", "cp": "U+13E6", "kind": "bmp_diff", "lower": "5ceaaeb6", "nt_normcase": "5ce18fa6"}
+{"api": "\\\u13e7", "category": "Lu", "cp": "U+13E7", "kind": "bmp_diff", "lower": "5ceaaeb7", "nt_normcase": "5ce18fa7"}
+{"api": "\\\u13e8", "category": "Lu", "cp": "U+13E8", "kind": "bmp_diff", "lower": "5ceaaeb8", "nt_normcase": "5ce18fa8"}
+{"api": "\\\u13e9", "category": "Lu", "cp": "U+13E9", "kind": "bmp_diff", "lower": "5ceaaeb9", "nt_normcase": "5ce18fa9"}
+{"api": "\\\u13ea", "category": "Lu", "cp": "U+13EA", "kind": "bmp_diff", "lower": "5ceaaeba", "nt_normcase": "5ce18faa"}
+{"api": "\\\u13eb", "category": "Lu", "cp": "U+13EB", "kind": "bmp_diff", "lower": "5ceaaebb", "nt_normcase": "5ce18fab"}
+{"api": "\\\u13ec", "category": "Lu", "cp": "U+13EC", "kind": "bmp_diff", "lower": "5ceaaebc", "nt_normcase": "5ce18fac"}
+{"api": "\\\u13ed", "category": "Lu", "cp": "U+13ED", "kind": "bmp_diff", "lower": "5ceaaebd", "nt_normcase": "5ce18fad"}
+{"api": "\\\u13ee", "category": "Lu", "cp": "U+13EE", "kind": "bmp_diff", "lower": "5ceaaebe", "nt_normcase": "5ce18fae"}
+{"api": "\\\u13ef", "category": "Lu", "cp": "U+13EF", "kind": "bmp_diff", "lower": "5ceaaebf", "nt_normcase": "5ce18faf"}
+{"api": "\\\u13f0", "category": "Lu", "cp": "U+13F0", "kind": "bmp_diff", "lower": "5ce18fb8", "nt_normcase": "5ce18fb0"}
+{"api": "\\\u13f1", "category": "Lu", "cp": "U+13F1", "kind": "bmp_diff", "lower": "5ce18fb9", "nt_normcase": "5ce18fb1"}
+{"api": "\\\u13f2", "category": "Lu", "cp": "U+13F2", "kind": "bmp_diff", "lower": "5ce18fba", "nt_normcase": "5ce18fb2"}
+{"api": "\\\u13f3", "category": "Lu", "cp": "U+13F3", "kind": "bmp_diff", "lower": "5ce18fbb", "nt_normcase": "5ce18fb3"}
+{"api": "\\\u13f4", "category": "Lu", "cp": "U+13F4", "kind": "bmp_diff", "lower": "5ce18fbc", "nt_normcase": "5ce18fb4"}
+{"api": "\\\u13f5", "category": "Lu", "cp": "U+13F5", "kind": "bmp_diff", "lower": "5ce18fbd", "nt_normcase": "5ce18fb5"}
+{"api": "\\\u1c90", "category": "Lu", "cp": "U+1C90", "kind": "bmp_diff", "lower": "5ce18390", "nt_normcase": "5ce1b290"}
+{"api": "\\\u1c91", "category": "Lu", "cp": "U+1C91", "kind": "bmp_diff", "lower": "5ce18391", "nt_normcase": "5ce1b291"}
+{"api": "\\\u1c92", "category": "Lu", "cp": "U+1C92", "kind": "bmp_diff", "lower": "5ce18392", "nt_normcase": "5ce1b292"}
+{"api": "\\\u1c93", "category": "Lu", "cp": "U+1C93", "kind": "bmp_diff", "lower": "5ce18393", "nt_normcase": "5ce1b293"}
+{"api": "\\\u1c94", "category": "Lu", "cp": "U+1C94", "kind": "bmp_diff", "lower": "5ce18394", "nt_normcase": "5ce1b294"}
+{"api": "\\\u1c95", "category": "Lu", "cp": "U+1C95", "kind": "bmp_diff", "lower": "5ce18395", "nt_normcase": "5ce1b295"}
+{"api": "\\\u1c96", "category": "Lu", "cp": "U+1C96", "kind": "bmp_diff", "lower": "5ce18396", "nt_normcase": "5ce1b296"}
+{"api": "\\\u1c97", "category": "Lu", "cp": "U+1C97", "kind": "bmp_diff", "lower": "5ce18397", "nt_normcase": "5ce1b297"}
+{"api": "\\\u1c98", "category": "Lu", "cp": "U+1C98", "kind": "bmp_diff", "lower": "5ce18398", "nt_normcase": "5ce1b298"}
+{"api": "\\\u1c99", "category": "Lu", "cp": "U+1C99", "kind": "bmp_diff", "lower": "5ce18399", "nt_normcase": "5ce1b299"}
+{"api": "\\\u1c9a", "category": "Lu", "cp": "U+1C9A", "kind": "bmp_diff", "lower": "5ce1839a", "nt_normcase": "5ce1b29a"}
+{"api": "\\\u1c9b", "category": "Lu", "cp": "U+1C9B", "kind": "bmp_diff", "lower": "5ce1839b", "nt_normcase": "5ce1b29b"}
+{"api": "\\\u1c9c", "category": "Lu", "cp": "U+1C9C", "kind": "bmp_diff", "lower": "5ce1839c", "nt_normcase": "5ce1b29c"}
+{"api": "\\\u1c9d", "category": "Lu", "cp": "U+1C9D", "kind": "bmp_diff", "lower": "5ce1839d", "nt_normcase": "5ce1b29d"}
+{"api": "\\\u1c9e", "category": "Lu", "cp": "U+1C9E", "kind": "bmp_diff", "lower": "5ce1839e", "nt_normcase": "5ce1b29e"}
+{"api": "\\\u1c9f", "category": "Lu", "cp": "U+1C9F", "kind": "bmp_diff", "lower": "5ce1839f", "nt_normcase": "5ce1b29f"}
+{"api": "\\\u1ca0", "category": "Lu", "cp": "U+1CA0", "kind": "bmp_diff", "lower": "5ce183a0", "nt_normcase": "5ce1b2a0"}
+{"api": "\\\u1ca1", "category": "Lu", "cp": "U+1CA1", "kind": "bmp_diff", "lower": "5ce183a1", "nt_normcase": "5ce1b2a1"}
+{"api": "\\\u1ca2", "category": "Lu", "cp": "U+1CA2", "kind": "bmp_diff", "lower": "5ce183a2", "nt_normcase": "5ce1b2a2"}
+{"api": "\\\u1ca3", "category": "Lu", "cp": "U+1CA3", "kind": "bmp_diff", "lower": "5ce183a3", "nt_normcase": "5ce1b2a3"}
+{"api": "\\\u1ca4", "category": "Lu", "cp": "U+1CA4", "kind": "bmp_diff", "lower": "5ce183a4", "nt_normcase": "5ce1b2a4"}
+{"api": "\\\u1ca5", "category": "Lu", "cp": "U+1CA5", "kind": "bmp_diff", "lower": "5ce183a5", "nt_normcase": "5ce1b2a5"}
+{"api": "\\\u1ca6", "category": "Lu", "cp": "U+1CA6", "kind": "bmp_diff", "lower": "5ce183a6", "nt_normcase": "5ce1b2a6"}
+{"api": "\\\u1ca7", "category": "Lu", "cp": "U+1CA7", "kind": "bmp_diff", "lower": "5ce183a7", "nt_normcase": "5ce1b2a7"}
+{"api": "\\\u1ca8", "category": "Lu", "cp": "U+1CA8", "kind": "bmp_diff", "lower": "5ce183a8", "nt_normcase": "5ce1b2a8"}
+{"api": "\\\u1ca9", "category": "Lu", "cp": "U+1CA9", "kind": "bmp_diff", "lower": "5ce183a9", "nt_normcase": "5ce1b2a9"}
+{"api": "\\\u1caa", "category": "Lu", "cp": "U+1CAA", "kind": "bmp_diff", "lower": "5ce183aa", "nt_normcase": "5ce1b2aa"}
+{"api": "\\\u1cab", "category": "Lu", "cp": "U+1CAB", "kind": "bmp_diff", "lower": "5ce183ab", "nt_normcase": "5ce1b2ab"}
+{"api": "\\\u1cac", "category": "Lu", "cp": "U+1CAC", "kind": "bmp_diff", "lower": "5ce183ac", "nt_normcase": "5ce1b2ac"}
+{"api": "\\\u1cad", "category": "Lu", "cp": "U+1CAD", "kind": "bmp_diff", "lower": "5ce183ad", "nt_normcase": "5ce1b2ad"}
+{"api": "\\\u1cae", "category": "Lu", "cp": "U+1CAE", "kind": "bmp_diff", "lower": "5ce183ae", "nt_normcase": "5ce1b2ae"}
+{"api": "\\\u1caf", "category": "Lu", "cp": "U+1CAF", "kind": "bmp_diff", "lower": "5ce183af", "nt_normcase": "5ce1b2af"}
+{"api": "\\\u1cb0", "category": "Lu", "cp": "U+1CB0", "kind": "bmp_diff", "lower": "5ce183b0", "nt_normcase": "5ce1b2b0"}
+{"api": "\\\u1cb1", "category": "Lu", "cp": "U+1CB1", "kind": "bmp_diff", "lower": "5ce183b1", "nt_normcase": "5ce1b2b1"}
+{"api": "\\\u1cb2", "category": "Lu", "cp": "U+1CB2", "kind": "bmp_diff", "lower": "5ce183b2", "nt_normcase": "5ce1b2b2"}
+{"api": "\\\u1cb3", "category": "Lu", "cp": "U+1CB3", "kind": "bmp_diff", "lower": "5ce183b3", "nt_normcase": "5ce1b2b3"}
+{"api": "\\\u1cb4", "category": "Lu", "cp": "U+1CB4", "kind": "bmp_diff", "lower": "5ce183b4", "nt_normcase": "5ce1b2b4"}
+{"api": "\\\u1cb5", "category": "Lu", "cp": "U+1CB5", "kind": "bmp_diff", "lower": "5ce183b5", "nt_normcase": "5ce1b2b5"}
+{"api": "\\\u1cb6", "category": "Lu", "cp": "U+1CB6", "kind": "bmp_diff", "lower": "5ce183b6", "nt_normcase": "5ce1b2b6"}
+{"api": "\\\u1cb7", "category": "Lu", "cp": "U+1CB7", "kind": "bmp_diff", "lower": "5ce183b7", "nt_normcase": "5ce1b2b7"}
+{"api": "\\\u1cb8", "category": "Lu", "cp": "U+1CB8", "kind": "bmp_diff", "lower": "5ce183b8", "nt_normcase": "5ce1b2b8"}
+{"api": "\\\u1cb9", "category": "Lu", "cp": "U+1CB9", "kind": "bmp_diff", "lower": "5ce183b9", "nt_normcase": "5ce1b2b9"}
+{"api": "\\\u1cba", "category": "Lu", "cp": "U+1CBA", "kind": "bmp_diff", "lower": "5ce183ba", "nt_normcase": "5ce1b2ba"}
+{"api": "\\\u1cbd", "category": "Lu", "cp": "U+1CBD", "kind": "bmp_diff", "lower": "5ce183bd", "nt_normcase": "5ce1b2bd"}
+{"api": "\\\u1cbe", "category": "Lu", "cp": "U+1CBE", "kind": "bmp_diff", "lower": "5ce183be", "nt_normcase": "5ce1b2be"}
+{"api": "\\\u1cbf", "category": "Lu", "cp": "U+1CBF", "kind": "bmp_diff", "lower": "5ce183bf", "nt_normcase": "5ce1b2bf"}
+{"api": "\\\u1e9e", "category": "Lu", "cp": "U+1E9E", "kind": "bmp_diff", "lower": "5cc39f", "nt_normcase": "5ce1ba9e"}
+{"api": "\\\u2126", "category": "Lu", "cp": "U+2126", "kind": "bmp_diff", "lower": "5ccf89", "nt_normcase": "5ce284a6"}
+{"api": "\\\u212a", "category": "Lu", "cp": "U+212A", "kind": "bmp_diff", "lower": "5c6b", "nt_normcase": "5ce284aa"}
+{"api": "\\\u212b", "category": "Lu", "cp": "U+212B", "kind": "bmp_diff", "lower": "5cc3a5", "nt_normcase": "5ce284ab"}
+{"api": "\\\u2c2f", "category": "Lu", "cp": "U+2C2F", "kind": "bmp_diff", "lower": "5ce2b19f", "nt_normcase": "5ce2b0af"}
+{"api": "\\\u2c70", "category": "Lu", "cp": "U+2C70", "kind": "bmp_diff", "lower": "5cc992", "nt_normcase": "5ce2b1b0"}
+{"api": "\\\u2c7e", "category": "Lu", "cp": "U+2C7E", "kind": "bmp_diff", "lower": "5cc8bf", "nt_normcase": "5ce2b1be"}
+{"api": "\\\u2c7f", "category": "Lu", "cp": "U+2C7F", "kind": "bmp_diff", "lower": "5cc980", "nt_normcase": "5ce2b1bf"}
+{"api": "\\\u2ceb", "category": "Lu", "cp": "U+2CEB", "kind": "bmp_diff", "lower": "5ce2b3ac", "nt_normcase": "5ce2b3ab"}
+{"api": "\\\u2ced", "category": "Lu", "cp": "U+2CED", "kind": "bmp_diff", "lower": "5ce2b3ae", "nt_normcase": "5ce2b3ad"}
+{"api": "\\\u2cf2", "category": "Lu", "cp": "U+2CF2", "kind": "bmp_diff", "lower": "5ce2b3b3", "nt_normcase": "5ce2b3b2"}
+{"api": "\\\ua660", "category": "Lu", "cp": "U+A660", "kind": "bmp_diff", "lower": "5cea99a1", "nt_normcase": "5cea99a0"}
+{"api": "\\\ua698", "category": "Lu", "cp": "U+A698", "kind": "bmp_diff", "lower": "5cea9a99", "nt_normcase": "5cea9a98"}
+{"api": "\\\ua69a", "category": "Lu", "cp": "U+A69A", "kind": "bmp_diff", "lower": "5cea9a9b", "nt_normcase": "5cea9a9a"}
+{"api": "\\\ua78d", "category": "Lu", "cp": "U+A78D", "kind": "bmp_diff", "lower": "5cc9a5", "nt_normcase": "5cea9e8d"}
+{"api": "\\\ua790", "category": "Lu", "cp": "U+A790", "kind": "bmp_diff", "lower": "5cea9e91", "nt_normcase": "5cea9e90"}
+{"api": "\\\ua792", "category": "Lu", "cp": "U+A792", "kind": "bmp_diff", "lower": "5cea9e93", "nt_normcase": "5cea9e92"}
+{"api": "\\\ua796", "category": "Lu", "cp": "U+A796", "kind": "bmp_diff", "lower": "5cea9e97", "nt_normcase": "5cea9e96"}
+{"api": "\\\ua798", "category": "Lu", "cp": "U+A798", "kind": "bmp_diff", "lower": "5cea9e99", "nt_normcase": "5cea9e98"}
+{"api": "\\\ua79a", "category": "Lu", "cp": "U+A79A", "kind": "bmp_diff", "lower": "5cea9e9b", "nt_normcase": "5cea9e9a"}
+{"api": "\\\ua79c", "category": "Lu", "cp": "U+A79C", "kind": "bmp_diff", "lower": "5cea9e9d", "nt_normcase": "5cea9e9c"}
+{"api": "\\\ua79e", "category": "Lu", "cp": "U+A79E", "kind": "bmp_diff", "lower": "5cea9e9f", "nt_normcase": "5cea9e9e"}
+{"api": "\\\ua7a0", "category": "Lu", "cp": "U+A7A0", "kind": "bmp_diff", "lower": "5cea9ea1", "nt_normcase": "5cea9ea0"}
+{"api": "\\\ua7a2", "category": "Lu", "cp": "U+A7A2", "kind": "bmp_diff", "lower": "5cea9ea3", "nt_normcase": "5cea9ea2"}
+{"api": "\\\ua7a4", "category": "Lu", "cp": "U+A7A4", "kind": "bmp_diff", "lower": "5cea9ea5", "nt_normcase": "5cea9ea4"}
+{"api": "\\\ua7a6", "category": "Lu", "cp": "U+A7A6", "kind": "bmp_diff", "lower": "5cea9ea7", "nt_normcase": "5cea9ea6"}
+{"api": "\\\ua7a8", "category": "Lu", "cp": "U+A7A8", "kind": "bmp_diff", "lower": "5cea9ea9", "nt_normcase": "5cea9ea8"}
+{"api": "\\\ua7aa", "category": "Lu", "cp": "U+A7AA", "kind": "bmp_diff", "lower": "5cc9a6", "nt_normcase": "5cea9eaa"}
+{"api": "\\\ua7ab", "category": "Lu", "cp": "U+A7AB", "kind": "bmp_diff", "lower": "5cc99c", "nt_normcase": "5cea9eab"}
+{"api": "\\\ua7ac", "category": "Lu", "cp": "U+A7AC", "kind": "bmp_diff", "lower": "5cc9a1", "nt_normcase": "5cea9eac"}
+{"api": "\\\ua7ad", "category": "Lu", "cp": "U+A7AD", "kind": "bmp_diff", "lower": "5cc9ac", "nt_normcase": "5cea9ead"}
+{"api": "\\\ua7ae", "category": "Lu", "cp": "U+A7AE", "kind": "bmp_diff", "lower": "5cc9aa", "nt_normcase": "5cea9eae"}
+{"api": "\\\ua7b0", "category": "Lu", "cp": "U+A7B0", "kind": "bmp_diff", "lower": "5cca9e", "nt_normcase": "5cea9eb0"}
+{"api": "\\\ua7b1", "category": "Lu", "cp": "U+A7B1", "kind": "bmp_diff", "lower": "5cca87", "nt_normcase": "5cea9eb1"}
+{"api": "\\\ua7b2", "category": "Lu", "cp": "U+A7B2", "kind": "bmp_diff", "lower": "5cca9d", "nt_normcase": "5cea9eb2"}
+{"api": "\\\ua7b3", "category": "Lu", "cp": "U+A7B3", "kind": "bmp_diff", "lower": "5ceaad93", "nt_normcase": "5cea9eb3"}
+{"api": "\\\ua7b4", "category": "Lu", "cp": "U+A7B4", "kind": "bmp_diff", "lower": "5cea9eb5", "nt_normcase": "5cea9eb4"}
+{"api": "\\\ua7b6", "category": "Lu", "cp": "U+A7B6", "kind": "bmp_diff", "lower": "5cea9eb7", "nt_normcase": "5cea9eb6"}
+{"api": "\\\ua7b8", "category": "Lu", "cp": "U+A7B8", "kind": "bmp_diff", "lower": "5cea9eb9", "nt_normcase": "5cea9eb8"}
+{"api": "\\\ua7ba", "category": "Lu", "cp": "U+A7BA", "kind": "bmp_diff", "lower": "5cea9ebb", "nt_normcase": "5cea9eba"}
+{"api": "\\\ua7bc", "category": "Lu", "cp": "U+A7BC", "kind": "bmp_diff", "lower": "5cea9ebd", "nt_normcase": "5cea9ebc"}
+{"api": "\\\ua7be", "category": "Lu", "cp": "U+A7BE", "kind": "bmp_diff", "lower": "5cea9ebf", "nt_normcase": "5cea9ebe"}
+{"api": "\\\ua7c0", "category": "Lu", "cp": "U+A7C0", "kind": "bmp_diff", "lower": "5cea9f81", "nt_normcase": "5cea9f80"}
+{"api": "\\\ua7c2", "category": "Lu", "cp": "U+A7C2", "kind": "bmp_diff", "lower": "5cea9f83", "nt_normcase": "5cea9f82"}
+{"api": "\\\ua7c4", "category": "Lu", "cp": "U+A7C4", "kind": "bmp_diff", "lower": "5cea9e94", "nt_normcase": "5cea9f84"}
+{"api": "\\\ua7c5", "category": "Lu", "cp": "U+A7C5", "kind": "bmp_diff", "lower": "5cca82", "nt_normcase": "5cea9f85"}
+{"api": "\\\ua7c6", "category": "Lu", "cp": "U+A7C6", "kind": "bmp_diff", "lower": "5ce1b68e", "nt_normcase": "5cea9f86"}
+{"api": "\\\ua7c7", "category": "Lu", "cp": "U+A7C7", "kind": "bmp_diff", "lower": "5cea9f88", "nt_normcase": "5cea9f87"}
+{"api": "\\\ua7c9", "category": "Lu", "cp": "U+A7C9", "kind": "bmp_diff", "lower": "5cea9f8a", "nt_normcase": "5cea9f89"}
+{"api": "\\\ua7d0", "category": "Lu", "cp": "U+A7D0", "kind": "bmp_diff", "lower": "5cea9f91", "nt_normcase": "5cea9f90"}
+{"api": "\\\ua7d6", "category": "Lu", "cp": "U+A7D6", "kind": "bmp_diff", "lower": "5cea9f97", "nt_normcase": "5cea9f96"}
+{"api": "\\\ua7d8", "category": "Lu", "cp": "U+A7D8", "kind": "bmp_diff", "lower": "5cea9f99", "nt_normcase": "5cea9f98"}
+{"api": "\\\ua7f5", "category": "Lu", "cp": "U+A7F5", "kind": "bmp_diff", "lower": "5cea9fb6", "nt_normcase": "5cea9fb5"}
+{"kind": "section", "name": "astral", "note": "sampled: every code point with a case mapping in the blocks that Unicode changed after 14.0, plus one unassigned one as a control"}
+{"api": "\\\ud801\udcb0", "category": "Lu", "cp": "U+104B0", "kind": "astral_diff", "lower": "5cf0909398", "nt_normcase": "5cf09092b0"}
+{"api": "\\\ud801\udcb1", "category": "Lu", "cp": "U+104B1", "kind": "astral_diff", "lower": "5cf0909399", "nt_normcase": "5cf09092b1"}
+{"api": "\\\ud801\udcb2", "category": "Lu", "cp": "U+104B2", "kind": "astral_diff", "lower": "5cf090939a", "nt_normcase": "5cf09092b2"}
+{"api": "\\\ud801\udcb3", "category": "Lu", "cp": "U+104B3", "kind": "astral_diff", "lower": "5cf090939b", "nt_normcase": "5cf09092b3"}
+{"api": "\\\ud801\udcb4", "category": "Lu", "cp": "U+104B4", "kind": "astral_diff", "lower": "5cf090939c", "nt_normcase": "5cf09092b4"}
+{"api": "\\\ud801\udcb5", "category": "Lu", "cp": "U+104B5", "kind": "astral_diff", "lower": "5cf090939d", "nt_normcase": "5cf09092b5"}
+{"api": "\\\ud801\udcb6", "category": "Lu", "cp": "U+104B6", "kind": "astral_diff", "lower": "5cf090939e", "nt_normcase": "5cf09092b6"}
+{"api": "\\\ud801\udcb7", "category": "Lu", "cp": "U+104B7", "kind": "astral_diff", "lower": "5cf090939f", "nt_normcase": "5cf09092b7"}
+{"api": "\\\ud801\udcb8", "category": "Lu", "cp": "U+104B8", "kind": "astral_diff", "lower": "5cf09093a0", "nt_normcase": "5cf09092b8"}
+{"api": "\\\ud801\udcb9", "category": "Lu", "cp": "U+104B9", "kind": "astral_diff", "lower": "5cf09093a1", "nt_normcase": "5cf09092b9"}
+{"api": "\\\ud801\udcba", "category": "Lu", "cp": "U+104BA", "kind": "astral_diff", "lower": "5cf09093a2", "nt_normcase": "5cf09092ba"}
+{"api": "\\\ud801\udcbb", "category": "Lu", "cp": "U+104BB", "kind": "astral_diff", "lower": "5cf09093a3", "nt_normcase": "5cf09092bb"}
+{"api": "\\\ud801\udcbc", "category": "Lu", "cp": "U+104BC", "kind": "astral_diff", "lower": "5cf09093a4", "nt_normcase": "5cf09092bc"}
+{"api": "\\\ud801\udcbd", "category": "Lu", "cp": "U+104BD", "kind": "astral_diff", "lower": "5cf09093a5", "nt_normcase": "5cf09092bd"}
+{"api": "\\\ud801\udcbe", "category": "Lu", "cp": "U+104BE", "kind": "astral_diff", "lower": "5cf09093a6", "nt_normcase": "5cf09092be"}
+{"api": "\\\ud801\udcbf", "category": "Lu", "cp": "U+104BF", "kind": "astral_diff", "lower": "5cf09093a7", "nt_normcase": "5cf09092bf"}
+{"api": "\\\ud801\udcc0", "category": "Lu", "cp": "U+104C0", "kind": "astral_diff", "lower": "5cf09093a8", "nt_normcase": "5cf0909380"}
+{"api": "\\\ud801\udcc1", "category": "Lu", "cp": "U+104C1", "kind": "astral_diff", "lower": "5cf09093a9", "nt_normcase": "5cf0909381"}
+{"api": "\\\ud801\udcc2", "category": "Lu", "cp": "U+104C2", "kind": "astral_diff", "lower": "5cf09093aa", "nt_normcase": "5cf0909382"}
+{"api": "\\\ud801\udcc3", "category": "Lu", "cp": "U+104C3", "kind": "astral_diff", "lower": "5cf09093ab", "nt_normcase": "5cf0909383"}
+{"api": "\\\ud801\udcc4", "category": "Lu", "cp": "U+104C4", "kind": "astral_diff", "lower": "5cf09093ac", "nt_normcase": "5cf0909384"}
+{"api": "\\\ud801\udcc5", "category": "Lu", "cp": "U+104C5", "kind": "astral_diff", "lower": "5cf09093ad", "nt_normcase": "5cf0909385"}
+{"api": "\\\ud801\udcc6", "category": "Lu", "cp": "U+104C6", "kind": "astral_diff", "lower": "5cf09093ae", "nt_normcase": "5cf0909386"}
+{"api": "\\\ud801\udcc7", "category": "Lu", "cp": "U+104C7", "kind": "astral_diff", "lower": "5cf09093af", "nt_normcase": "5cf0909387"}
+{"api": "\\\ud801\udcc8", "category": "Lu", "cp": "U+104C8", "kind": "astral_diff", "lower": "5cf09093b0", "nt_normcase": "5cf0909388"}
+{"api": "\\\ud801\udcc9", "category": "Lu", "cp": "U+104C9", "kind": "astral_diff", "lower": "5cf09093b1", "nt_normcase": "5cf0909389"}
+{"api": "\\\ud801\udcca", "category": "Lu", "cp": "U+104CA", "kind": "astral_diff", "lower": "5cf09093b2", "nt_normcase": "5cf090938a"}
+{"api": "\\\ud801\udccb", "category": "Lu", "cp": "U+104CB", "kind": "astral_diff", "lower": "5cf09093b3", "nt_normcase": "5cf090938b"}
+{"api": "\\\ud801\udccc", "category": "Lu", "cp": "U+104CC", "kind": "astral_diff", "lower": "5cf09093b4", "nt_normcase": "5cf090938c"}
+{"api": "\\\ud801\udccd", "category": "Lu", "cp": "U+104CD", "kind": "astral_diff", "lower": "5cf09093b5", "nt_normcase": "5cf090938d"}
+{"api": "\\\ud801\udcce", "category": "Lu", "cp": "U+104CE", "kind": "astral_diff", "lower": "5cf09093b6", "nt_normcase": "5cf090938e"}
+{"api": "\\\ud801\udccf", "category": "Lu", "cp": "U+104CF", "kind": "astral_diff", "lower": "5cf09093b7", "nt_normcase": "5cf090938f"}
+{"api": "\\\ud801\udcd0", "category": "Lu", "cp": "U+104D0", "kind": "astral_diff", "lower": "5cf09093b8", "nt_normcase": "5cf0909390"}
+{"api": "\\\ud801\udcd1", "category": "Lu", "cp": "U+104D1", "kind": "astral_diff", "lower": "5cf09093b9", "nt_normcase": "5cf0909391"}
+{"api": "\\\ud801\udcd2", "category": "Lu", "cp": "U+104D2", "kind": "astral_diff", "lower": "5cf09093ba", "nt_normcase": "5cf0909392"}
+{"api": "\\\ud801\udcd3", "category": "Lu", "cp": "U+104D3", "kind": "astral_diff", "lower": "5cf09093bb", "nt_normcase": "5cf0909393"}
+{"api": "\\\ud83a\udd00", "category": "Lu", "cp": "U+1E900", "kind": "astral_diff", "lower": "5cf09ea4a2", "nt_normcase": "5cf09ea480"}
+{"api": "\\\ud83a\udd01", "category": "Lu", "cp": "U+1E901", "kind": "astral_diff", "lower": "5cf09ea4a3", "nt_normcase": "5cf09ea481"}
+{"api": "\\\ud83a\udd02", "category": "Lu", "cp": "U+1E902", "kind": "astral_diff", "lower": "5cf09ea4a4", "nt_normcase": "5cf09ea482"}
+{"api": "\\\ud83a\udd03", "category": "Lu", "cp": "U+1E903", "kind": "astral_diff", "lower": "5cf09ea4a5", "nt_normcase": "5cf09ea483"}
+{"api": "\\\ud83a\udd04", "category": "Lu", "cp": "U+1E904", "kind": "astral_diff", "lower": "5cf09ea4a6", "nt_normcase": "5cf09ea484"}
+{"api": "\\\ud83a\udd05", "category": "Lu", "cp": "U+1E905", "kind": "astral_diff", "lower": "5cf09ea4a7", "nt_normcase": "5cf09ea485"}
+{"api": "\\\ud83a\udd06", "category": "Lu", "cp": "U+1E906", "kind": "astral_diff", "lower": "5cf09ea4a8", "nt_normcase": "5cf09ea486"}
+{"api": "\\\ud83a\udd07", "category": "Lu", "cp": "U+1E907", "kind": "astral_diff", "lower": "5cf09ea4a9", "nt_normcase": "5cf09ea487"}
+{"api": "\\\ud83a\udd08", "category": "Lu", "cp": "U+1E908", "kind": "astral_diff", "lower": "5cf09ea4aa", "nt_normcase": "5cf09ea488"}
+{"api": "\\\ud83a\udd09", "category": "Lu", "cp": "U+1E909", "kind": "astral_diff", "lower": "5cf09ea4ab", "nt_normcase": "5cf09ea489"}
+{"api": "\\\ud83a\udd0a", "category": "Lu", "cp": "U+1E90A", "kind": "astral_diff", "lower": "5cf09ea4ac", "nt_normcase": "5cf09ea48a"}
+{"api": "\\\ud83a\udd0b", "category": "Lu", "cp": "U+1E90B", "kind": "astral_diff", "lower": "5cf09ea4ad", "nt_normcase": "5cf09ea48b"}
+{"api": "\\\ud83a\udd0c", "category": "Lu", "cp": "U+1E90C", "kind": "astral_diff", "lower": "5cf09ea4ae", "nt_normcase": "5cf09ea48c"}
+{"api": "\\\ud83a\udd0d", "category": "Lu", "cp": "U+1E90D", "kind": "astral_diff", "lower": "5cf09ea4af", "nt_normcase": "5cf09ea48d"}
+{"api": "\\\ud83a\udd0e", "category": "Lu", "cp": "U+1E90E", "kind": "astral_diff", "lower": "5cf09ea4b0", "nt_normcase": "5cf09ea48e"}
+{"api": "\\\ud83a\udd0f", "category": "Lu", "cp": "U+1E90F", "kind": "astral_diff", "lower": "5cf09ea4b1", "nt_normcase": "5cf09ea48f"}
+{"api": "\\\ud83a\udd10", "category": "Lu", "cp": "U+1E910", "kind": "astral_diff", "lower": "5cf09ea4b2", "nt_normcase": "5cf09ea490"}
+{"api": "\\\ud83a\udd11", "category": "Lu", "cp": "U+1E911", "kind": "astral_diff", "lower": "5cf09ea4b3", "nt_normcase": "5cf09ea491"}
+{"api": "\\\ud83a\udd12", "category": "Lu", "cp": "U+1E912", "kind": "astral_diff", "lower": "5cf09ea4b4", "nt_normcase": "5cf09ea492"}
+{"api": "\\\ud83a\udd13", "category": "Lu", "cp": "U+1E913", "kind": "astral_diff", "lower": "5cf09ea4b5", "nt_normcase": "5cf09ea493"}
+{"api": "\\\ud83a\udd14", "category": "Lu", "cp": "U+1E914", "kind": "astral_diff", "lower": "5cf09ea4b6", "nt_normcase": "5cf09ea494"}
+{"api": "\\\ud83a\udd15", "category": "Lu", "cp": "U+1E915", "kind": "astral_diff", "lower": "5cf09ea4b7", "nt_normcase": "5cf09ea495"}
+{"api": "\\\ud83a\udd16", "category": "Lu", "cp": "U+1E916", "kind": "astral_diff", "lower": "5cf09ea4b8", "nt_normcase": "5cf09ea496"}
+{"api": "\\\ud83a\udd17", "category": "Lu", "cp": "U+1E917", "kind": "astral_diff", "lower": "5cf09ea4b9", "nt_normcase": "5cf09ea497"}
+{"api": "\\\ud83a\udd18", "category": "Lu", "cp": "U+1E918", "kind": "astral_diff", "lower": "5cf09ea4ba", "nt_normcase": "5cf09ea498"}
+{"api": "\\\ud83a\udd19", "category": "Lu", "cp": "U+1E919", "kind": "astral_diff", "lower": "5cf09ea4bb", "nt_normcase": "5cf09ea499"}
+{"api": "\\\ud83a\udd1a", "category": "Lu", "cp": "U+1E91A", "kind": "astral_diff", "lower": "5cf09ea4bc", "nt_normcase": "5cf09ea49a"}
+{"api": "\\\ud83a\udd1b", "category": "Lu", "cp": "U+1E91B", "kind": "astral_diff", "lower": "5cf09ea4bd", "nt_normcase": "5cf09ea49b"}
+{"api": "\\\ud83a\udd1c", "category": "Lu", "cp": "U+1E91C", "kind": "astral_diff", "lower": "5cf09ea4be", "nt_normcase": "5cf09ea49c"}
+{"api": "\\\ud83a\udd1d", "category": "Lu", "cp": "U+1E91D", "kind": "astral_diff", "lower": "5cf09ea4bf", "nt_normcase": "5cf09ea49d"}
+{"api": "\\\ud83a\udd1e", "category": "Lu", "cp": "U+1E91E", "kind": "astral_diff", "lower": "5cf09ea580", "nt_normcase": "5cf09ea49e"}
+{"api": "\\\ud83a\udd1f", "category": "Lu", "cp": "U+1E91F", "kind": "astral_diff", "lower": "5cf09ea581", "nt_normcase": "5cf09ea49f"}
+{"api": "\\\ud83a\udd20", "category": "Lu", "cp": "U+1E920", "kind": "astral_diff", "lower": "5cf09ea582", "nt_normcase": "5cf09ea4a0"}
+{"api": "\\\ud83a\udd21", "category": "Lu", "cp": "U+1E921", "kind": "astral_diff", "lower": "5cf09ea583", "nt_normcase": "5cf09ea4a1"}
+{"api": "\\\ud83c\udda0", "cp": "U+1F1A0", "kind": "control_unassigned", "lower": "5cf09f86a0", "nt_normcase": "5cf09f86a0"}
+{"all_three_agree": 65358, "asked": 65628, "errors": 0, "kind": "summary", "nt_differs_from_api": 0, "nt_differs_from_lower": 270, "nt_matches_api": 270}
+{"kind": "done"}

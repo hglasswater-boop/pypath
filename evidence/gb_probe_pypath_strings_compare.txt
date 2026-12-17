@@ -1,0 +1,16 @@
+== versions ==
+3.11.9 nt win32 14.0.0
+3.12.3 posix linux 15.0.0
+== application interpreter ==
+86
+== system interpreter ==
+86
+== field-level differences between the two ==
+'C:.'                        nt_normpath: app=433a2e sys=433a
+'C:\\İ'                      nt_normcase: app=633a5cc4b0 sys=633a5c69cc87
+'C:\\İistanbul'              nt_normcase: app=633a5cc4b0697374616e62756c sys=633a5c69cc87697374616e62756c
+'C:\\ΑΣ'                     nt_normcase: app=633a5cceb1cf83 sys=633a5cceb1cf82
+'C:\\ΣΟΣ'                    nt_normcase: app=633a5ccf83cebfcf83 sys=633a5ccf83cebfcf82
+'C:\\𐒰'                      nt_normcase: app=633a5cf09092b0 sys=633a5cf0909398
+'C:\\𞤀'                      nt_normcase: app=633a5cf09ea480 sys=633a5cf09ea4a2
+field_differences=7 over inputs=84
